@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style4.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Cambiar Fondo</title>
+    <script>
+        function cambiarFondo() {
+            const fondos = document.querySelectorAll('.fondo');
+            for (var i = 0; i <= 3; i++) {
+                fondos[i].style.backgroundColor = 'lightblue';
+            }
+        }
+    </script>
+</head>
+<body>
+    <main id="principal">
+        <section id="contenido">
+            <div id="titulo">
+                <h1 id="texto">Da clic al botón y cambiara el fondo del contenido</h1>
+            </div>
+            <section id="recuadros">
+                <section class="fondo">Hola</section>
+                <section class="fondo">Como estas?</section>
+                <section class="fondo">Que haces?</section>
+            </section>
+            <input id="btn" type="button" onclick="cambiarFondo();" value="Cambiar Fondo"></input>
+                <a id="regresar" href="index.html"><i class="bi bi-arrow-bar-left"></i></a>
+        </section>
+    </main>
+</body>
+</html>

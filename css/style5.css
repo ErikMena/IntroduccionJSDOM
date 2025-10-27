@@ -1,0 +1,22 @@
+p {
+    text-align: center;
+    margin-top: 80px;
+    font-size: 2em;
+}
+
+section #btn {
+    margin-top: 112px;
+    width: auto;
+    height: 48px;
+    color: #ffffff;
+    background-color: #1f42b3e3;
+    padding: 10px 20px;
+    border: 1px solid #1f42b3e3;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px #1f42b3e3;
+}
+
+#regresar {
+    margin-top: 20px;
+}

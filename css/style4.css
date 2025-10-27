@@ -1,0 +1,32 @@
+#recuadros {
+    display: flex;
+    flex: row;
+    margin-top: 30px;
+    gap: 20px;
+}
+
+.fondo {
+    width: 200px;
+    height: 200px;
+    border: 1px solid #1f42b3e3;
+    border-radius: 8px;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+}
+section #btn {
+    margin-top: 18px;
+    width: auto;
+    height: 48px;
+    color: #ffffff;
+    background-color: #1f42b3e3;
+    padding: 10px 20px;
+    border: 1px solid #1f42b3e3;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px #1f42b3e3;
+}
+
+#regresar {
+    margin-top: 18px;
+}
